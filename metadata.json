@@ -1,0 +1,5 @@
+{
+  "name": "Zenith AI Code Tutor",
+  "description": "An intelligent, futuristic IDE with built-in AI debugging, code quality analysis, and instant feedback powered by Gemini 2.5.",
+  "requestFramePermissions": []
+}
